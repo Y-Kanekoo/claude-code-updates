@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-from __future__ import annotations
+# ローカルProjects配下のプロジェクト概要カタログを生成する。
 
-"""ローカルProjects配下のプロジェクト概要カタログを生成する。"""
+from __future__ import annotations
 
 import argparse
 import json
